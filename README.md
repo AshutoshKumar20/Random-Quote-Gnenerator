@@ -1,2 +1,2 @@
 # Random-Quote-Gnenerator
-Generates random quotes on every click
+Generates random Quotes on Every Click
